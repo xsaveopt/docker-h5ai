@@ -52,7 +52,7 @@ printf '%s\n' "$$" > "$STUB_DIR/nginx.pid"
 [ -n "${NGINX_EXIT:-}" ] && { sleep "${NGINX_DELAY:-0}"; exit "$NGINX_EXIT"; }
 exec sleep 30
 STUB
-  cat > "$STUB_BIN/php-fpm8.5" <<'STUB'
+  cat > "$STUB_BIN/php-fpm8.6" <<'STUB'
 #!/usr/bin/env bash
 printf 'php-fpm %s\n' "$*" >> "$STUB_LOG"
 printf '%s\n' "$$" > "$STUB_DIR/php-fpm.pid"
@@ -64,7 +64,7 @@ STUB
 printf 'htpasswd %s\n' "$1" >> "$STUB_LOG"
 printf 'admin:$2y$05$stubhash\n'
 STUB
-  chmod +x "$STUB_BIN/nginx" "$STUB_BIN/php-fpm8.5" "$STUB_BIN/htpasswd"
+  chmod +x "$STUB_BIN/nginx" "$STUB_BIN/php-fpm8.6" "$STUB_BIN/htpasswd"
   export STUB_LOG STUB_DIR="$CASE_DIR"
 }
 

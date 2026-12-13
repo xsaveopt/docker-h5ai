@@ -463,7 +463,7 @@ fi
 nginx -p /etc/nginx -c nginx.conf &
 nginx_pid=$!
 
-php-fpm8.5 -F -O -y /etc/h5ai/php-fpm.conf &
+php-fpm8.6 -F -O -y /etc/h5ai/php-fpm.conf &
 php_fpm_pid=$!
 
 exit_code=0

@@ -1,6 +1,6 @@
 FROM debian:stable-slim AS build
 
-ENV PHP_VERSION=8.5
+ENV PHP_VERSION=8.6
 ENV H5AI_VERSION=0.30.0
 
 RUN set -xe \
